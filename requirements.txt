@@ -1,0 +1,7 @@
+Flask
+requests
+mysql-connector-python
+pyodbc
+bcrypt
+psycopg2-binary
+supabase
